@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered inside 66dp safe zone (coords ~21..87) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26C37.43,26 24,37.86 24,52.5c0,6.71 2.82,12.84 7.48,17.52L28.8,80.4c-0.37,1.45 1.03,2.71 2.45,2.2l11.6,-4.19C46.3,79.45 50.07,80 54,80c16.57,0 30,-11.86 30,-27.5S70.57,26 54,26z" />
+    <!-- 3 ascending sound-wave / IELTS band bars -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M42,50c1.93,0 3.5,1.57 3.5,3.5v9c0,1.93 -1.57,3.5 -3.5,3.5s-3.5,-1.57 -3.5,-3.5v-9C38.5,51.57 40.07,50 42,50z" />
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M54,43c1.93,0 3.5,1.57 3.5,3.5v16c0,1.93 -1.57,3.5 -3.5,3.5s-3.5,-1.57 -3.5,-3.5v-16C50.5,44.57 52.07,43 54,43z" />
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M66,37c1.93,0 3.5,1.57 3.5,3.5v22c0,1.93 -1.57,3.5 -3.5,3.5s-3.5,-1.57 -3.5,-3.5v-22C62.5,38.57 64.07,37 66,37z" />
+</vector>

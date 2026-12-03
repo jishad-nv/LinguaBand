@@ -1,0 +1,6 @@
+{
+  "name": "LinguaBand",
+  "description": "All-in-one English learning and IELTS prep app using the Gemini API",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
